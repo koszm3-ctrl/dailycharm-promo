@@ -1,0 +1,32 @@
+{
+  "title": "a timeline and a diary and a mood log",
+  "caption": "#timeblocking #moodtracker #todolist #dailyplanner #productivity #dailycharm",
+  "music": "clear_afternoon.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/desk-lean.mp4"
+      },
+      "show": 3.8,
+      "style": "tiktok",
+      "text": [
+        "my planner has a timeline",
+        "AND a diary",
+        "AND a mood log??"
+      ]
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 0.4,
+        "to": 14.3
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}

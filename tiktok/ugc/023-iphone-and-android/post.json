@@ -1,0 +1,32 @@
+{
+  "title": "footprints on iphone and android",
+  "caption": "#android #cozyapps #todolist #dailyplanner #productivity #dailycharm",
+  "music": "clear_moonlight.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/walk-hairtuck.mp4"
+      },
+      "show": 3.8,
+      "style": "tiktok",
+      "text": [
+        "psa: your to-do list can",
+        "pay you in footprints",
+        "on iphone AND android"
+      ]
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 0.4,
+        "to": 8.0
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}

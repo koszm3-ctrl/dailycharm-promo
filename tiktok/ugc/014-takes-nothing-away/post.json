@@ -1,0 +1,33 @@
+{
+  "title": "when your planner takes nothing away",
+  "caption": "#gentleproductivity #todolist #dailyplanner #productivity #dailycharm",
+  "music": "clear_afternoon.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/happy-tears.mp4"
+      },
+      "show": 4.4,
+      "style": "tiktok",
+      "text": [
+        "when you skip a day",
+        "and your planner",
+        "takes nothing away"
+      ],
+      "at": "top"
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 0.4,
+        "to": 8.0
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}

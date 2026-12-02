@@ -1,0 +1,31 @@
+{
+  "title": "me everyday at work vs my planner",
+  "caption": "#worklife #timeblocking #todolist #dailyplanner #productivity #dailycharm",
+  "music": "a_moment.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/work-typing.mp4"
+      },
+      "show": 4.4,
+      "style": "tiktok",
+      "text": [
+        "my planner now:",
+        "a timeline of the whole day"
+      ]
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 5.6,
+        "to": 14.3
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}

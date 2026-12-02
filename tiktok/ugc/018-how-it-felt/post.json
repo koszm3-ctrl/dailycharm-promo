@@ -1,0 +1,32 @@
+{
+  "title": "the to-do app that asks how your day felt",
+  "caption": "#moodtracker #todolist #dailyplanner #productivity #dailycharm",
+  "music": "clear_afternoon.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/kitchen-secret.mp4"
+      },
+      "show": 3.8,
+      "style": "tiktok",
+      "text": [
+        "the to-do app that asks",
+        "how your day felt,",
+        "not just what you finished"
+      ]
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 0.4,
+        "to": 8.0
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}

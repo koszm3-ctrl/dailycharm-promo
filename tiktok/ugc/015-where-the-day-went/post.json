@@ -1,0 +1,31 @@
+{
+  "title": "the planner that shows where your day went",
+  "caption": "#timeblocking #todolist #dailyplanner #productivity #dailycharm",
+  "music": "clear_moonlight.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/desk-lean.mp4"
+      },
+      "show": 3.8,
+      "style": "tiktok",
+      "text": [
+        "the planner that shows you",
+        "where your whole day went"
+      ]
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 5.6,
+        "to": 14.3
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}

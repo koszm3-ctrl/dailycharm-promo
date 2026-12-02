@@ -1,0 +1,35 @@
+{
+  "title": "footprints for finishing one task",
+  "caption": "#cozyapps #todolist #dailyplanner #productivity #dailycharm",
+  "music": "clear_moonlight.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/sofa-giggle.mp4"
+      },
+      "show": 5.8,
+      "style": "tiktok",
+      "text": [
+        "when you finish ONE task",
+        "and your planner hands you",
+        "footprints to decorate",
+        "a tiny room",
+        "like that's normal"
+      ],
+      "at": "top"
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 0.4,
+        "to": 8.0
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}

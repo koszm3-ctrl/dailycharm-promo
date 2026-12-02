@@ -1,0 +1,31 @@
+{
+  "title": "checking off a habit to watch the ring fill",
+  "caption": "#habittracker #todolist #dailyplanner #productivity #dailycharm",
+  "music": "a_moment.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/walk-hairtuck.mp4"
+      },
+      "show": 3.8,
+      "style": "tiktok",
+      "text": [
+        "POV: you check off a habit",
+        "just to watch the ring fill"
+      ]
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 0.4,
+        "to": 8.0
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}

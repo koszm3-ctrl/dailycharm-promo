@@ -1,0 +1,33 @@
+{
+  "title": "planning tomorrow is just typing",
+  "caption": "#lifehack #todolist #dailyplanner #productivity #dailycharm",
+  "music": "a_moment.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/happy-tears.mp4"
+      },
+      "show": 4.4,
+      "style": "tiktok",
+      "text": [
+        "when planning tomorrow",
+        "is just typing",
+        "'tomorrow 9am gym'"
+      ],
+      "at": "top"
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 5.6,
+        "to": 14.3
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}
