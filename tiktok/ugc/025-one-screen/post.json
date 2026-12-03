@@ -1,0 +1,32 @@
+{
+  "title": "to-dos, habits and mood on one screen",
+  "caption": "#habittracker #moodtracker #todolist #dailyplanner #productivity #dailycharm",
+  "music": "dawn_mist.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/couch-surprise.mp4"
+      },
+      "show": 3.8,
+      "style": "tiktok",
+      "text": [
+        "wait. my to-dos, habits",
+        "and mood are all",
+        "on one screen??"
+      ]
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 0.4,
+        "to": 8.0
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}

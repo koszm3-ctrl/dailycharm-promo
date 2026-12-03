@@ -1,0 +1,32 @@
+{
+  "title": "that was the whole setup",
+  "caption": "#lifehack #todolist #dailyplanner #productivity #dailycharm",
+  "music": "dawn_mist.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/walk-hairtuck.mp4"
+      },
+      "show": 3.8,
+      "style": "tiktok",
+      "text": [
+        "POV: you typed",
+        "'tomorrow 3pm dentist'",
+        "and that was the whole setup"
+      ]
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 0.4,
+        "to": 14.3
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}

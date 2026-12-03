@@ -1,0 +1,31 @@
+{
+  "title": "my day on a timeline",
+  "caption": "#timeblocking #todolist #dailyplanner #productivity #dailycharm",
+  "music": "clear_afternoon.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/desk-lean.mp4"
+      },
+      "show": 3.8,
+      "style": "tiktok",
+      "text": [
+        "so this is what my day",
+        "looks like on a timeline"
+      ]
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 5.6,
+        "to": 14.3
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}

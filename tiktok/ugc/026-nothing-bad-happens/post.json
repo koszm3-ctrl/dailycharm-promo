@@ -1,0 +1,31 @@
+{
+  "title": "the list isn't done and nothing bad happens",
+  "caption": "#gentleproductivity #todolist #dailyplanner #productivity #dailycharm",
+  "music": "a_moment.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/car-relief.mp4"
+      },
+      "show": 3.8,
+      "style": "tiktok",
+      "text": [
+        "POV: the list isn't done",
+        "and nothing bad happens"
+      ]
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 0.4,
+        "to": 8.0
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}
