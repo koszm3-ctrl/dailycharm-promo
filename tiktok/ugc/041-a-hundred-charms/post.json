@@ -1,0 +1,31 @@
+{
+  "title": "there are 100 of these charms",
+  "caption": "#cozyapps #todolist #dailyplanner #productivity #dailycharm",
+  "music": "dawn_mist.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/couch-surprise.mp4"
+      },
+      "show": 3.8,
+      "style": "tiktok",
+      "text": [
+        "wait. there are 100",
+        "of these little charms??"
+      ]
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 0.4,
+        "to": 8.0
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}

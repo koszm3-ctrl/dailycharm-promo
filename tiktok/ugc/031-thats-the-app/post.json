@@ -1,0 +1,32 @@
+{
+  "title": "a to-do list with a room",
+  "caption": "#cozyapps #todolist #dailyplanner #productivity #dailycharm",
+  "music": "clear_afternoon.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/kitchen-secret.mp4"
+      },
+      "show": 3.8,
+      "style": "tiktok",
+      "text": [
+        "a to-do list with a room",
+        "you get to decorate.",
+        "that's it. that's the app."
+      ]
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 0.4,
+        "to": 8.0
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}

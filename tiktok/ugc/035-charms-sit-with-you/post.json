@@ -1,0 +1,32 @@
+{
+  "title": "a focus timer where charms sit with you",
+  "caption": "#focustimer #todolist #dailyplanner #productivity #dailycharm",
+  "music": "clear_afternoon.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/desk-lean.mp4"
+      },
+      "show": 3.8,
+      "style": "tiktok",
+      "text": [
+        "a planner with a focus timer",
+        "where tiny charms",
+        "sit with you"
+      ]
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 0.4,
+        "to": 14.3
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}

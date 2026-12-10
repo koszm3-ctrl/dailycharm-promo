@@ -1,0 +1,31 @@
+{
+  "title": "me at work vs my planner",
+  "caption": "#worklife #todolist #dailyplanner #productivity #dailycharm",
+  "music": "clear_afternoon.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/work-typing.mp4"
+      },
+      "show": 4.4,
+      "style": "tiktok",
+      "text": [
+        "meanwhile my planner:",
+        "'take a little break'"
+      ]
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 0.4,
+        "to": 8.0
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "finishing a task makes a charm cheer",
+  "caption": "#cozyapps #todolist #dailyplanner #productivity #dailycharm",
+  "music": "clear_moonlight.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/couch-surprise.mp4"
+      },
+      "show": 3.8,
+      "style": "tiktok",
+      "text": [
+        "wait. finishing a task",
+        "makes a little charm cheer??"
+      ]
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 0.4,
+        "to": 8.0
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}

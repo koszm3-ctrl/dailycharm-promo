@@ -1,0 +1,34 @@
+{
+  "title": "a gift box in your to-do app",
+  "caption": "#cozyapps #todolist #dailyplanner #productivity #dailycharm",
+  "music": "clear_moonlight.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/sofa-giggle.mp4"
+      },
+      "show": 5.8,
+      "style": "tiktok",
+      "text": [
+        "when you tap a gift box",
+        "in your to-do app",
+        "and a new charm",
+        "moves into your room"
+      ],
+      "at": "top"
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 0.4,
+        "to": 8.0
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}

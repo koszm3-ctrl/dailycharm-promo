@@ -1,0 +1,32 @@
+{
+  "title": "my whole day on one timeline",
+  "caption": "#timeblocking #todolist #dailyplanner #productivity #dailycharm",
+  "music": "a_moment.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/cafe-pause.mp4"
+      },
+      "show": 3.8,
+      "style": "tiktok",
+      "text": [
+        "my whole day,",
+        "stacked on one timeline.",
+        "i can't unsee it"
+      ]
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 5.6,
+        "to": 14.3
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}
