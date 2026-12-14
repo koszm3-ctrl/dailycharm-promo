@@ -1,0 +1,33 @@
+{
+  "title": "today on one clean timeline",
+  "caption": "#timeblocking #todolist #dailyplanner #productivity #dailycharm",
+  "music": "clear_moonlight.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/happy-tears.mp4"
+      },
+      "show": 4.4,
+      "style": "tiktok",
+      "text": [
+        "when the week starts",
+        "and your planner shows",
+        "today on one clean timeline"
+      ],
+      "at": "top"
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 5.6,
+        "to": 14.3
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}

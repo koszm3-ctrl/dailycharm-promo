@@ -1,0 +1,32 @@
+{
+  "title": "your steps turned into footprints",
+  "caption": "#cozyapps #todolist #dailyplanner #productivity #dailycharm",
+  "music": "clear_moonlight.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/walk-hairtuck.mp4"
+      },
+      "show": 3.8,
+      "style": "tiktok",
+      "text": [
+        "POV: your steps today",
+        "just turned into footprints",
+        "for tiny furniture"
+      ]
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 0.4,
+        "to": 8.0
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}

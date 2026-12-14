@@ -1,0 +1,32 @@
+{
+  "title": "to-do list done, day closed",
+  "caption": "#journaling #todolist #dailyplanner #productivity #dailycharm",
+  "music": "clear_afternoon.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/car-relief.mp4"
+      },
+      "show": 3.8,
+      "style": "tiktok",
+      "text": [
+        "to-do list: done.",
+        "diary: one line.",
+        "day: closed."
+      ]
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 5.6,
+        "to": 14.3
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}

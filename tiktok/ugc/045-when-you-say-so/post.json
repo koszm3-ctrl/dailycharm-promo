@@ -1,0 +1,32 @@
+{
+  "title": "moves unfinished stuff to tomorrow",
+  "caption": "#gentleproductivity #todolist #dailyplanner #productivity #dailycharm",
+  "music": "a_moment.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/desk-lean.mp4"
+      },
+      "show": 3.8,
+      "style": "tiktok",
+      "text": [
+        "a to-do app that moves",
+        "unfinished stuff to tomorrow",
+        "when you say so"
+      ]
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 0.4,
+        "to": 8.0
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}

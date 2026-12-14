@@ -1,0 +1,34 @@
+{
+  "title": "when your charms start playing tag",
+  "caption": "#cozyapps #todolist #dailyplanner #productivity #dailycharm",
+  "music": "clear_afternoon.m4a",
+  "scenes": [
+    {
+      "veo": {
+        "clip": "../hooks/sofa-giggle.mp4"
+      },
+      "show": 5.8,
+      "style": "tiktok",
+      "text": [
+        "when your charms",
+        "start playing tag",
+        "in the room you furnished",
+        "with footprints"
+      ],
+      "at": "top"
+    },
+    {
+      "demo": {
+        "file": "../demo-phone.mp4",
+        "from": 0.4,
+        "to": 8.0
+      }
+    },
+    {
+      "end": {
+        "seconds": 2.0,
+        "line": "Free on the App Store & Google Play"
+      }
+    }
+  ]
+}
