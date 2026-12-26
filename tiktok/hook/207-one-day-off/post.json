@@ -1,0 +1,38 @@
+{
+  "title": "one day off and my list:",
+  "caption": "#todolist #productivity #lockscreen #relatable #dailycharm",
+  "variant": {
+    "name": "207-one-day-off",
+    "head": [
+      "one day off",
+      "and my list:"
+    ],
+    "one": "task",
+    "many": "tasks",
+    "tasks": [
+      "reply to Sarah",
+      "approve invoice",
+      "sign contract",
+      "call the vet",
+      "pay rent",
+      "weekly report",
+      "fix the deck",
+      "book flights",
+      "renew passport",
+      "order cables",
+      "review PR #88",
+      "team sync",
+      "dentist 3pm",
+      "grocery run",
+      "gym 7pm",
+      "budget sheet",
+      "dog walk",
+      "return package",
+      "laundry",
+      "text Jake",
+      "water plants",
+      "meal prep",
+      "clean desk"
+    ]
+  }
+}

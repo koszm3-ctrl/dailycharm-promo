@@ -1,0 +1,38 @@
+{
+  "title": "my monday morning:",
+  "caption": "#todolist #productivity #lockscreen #relatable #dailycharm",
+  "variant": {
+    "name": "201-monday-morning",
+    "head": [
+      "my monday",
+      "morning:"
+    ],
+    "one": "task",
+    "many": "tasks",
+    "tasks": [
+      "reply to Sarah",
+      "pay rent",
+      "standup 9:30",
+      "dentist 3pm",
+      "buy milk",
+      "email boss",
+      "laundry",
+      "call mom",
+      "finish deck",
+      "water plants",
+      "book flights",
+      "team sync",
+      "groceries",
+      "fix bug #12",
+      "read 20 pages",
+      "renew passport",
+      "clean desk",
+      "send invoice",
+      "dog walk",
+      "meal prep",
+      "budget sheet",
+      "return package",
+      "text Jake"
+    ]
+  }
+}
