@@ -1,0 +1,38 @@
+{
+  "title": "group project, day one:",
+  "caption": "#todolist #productivity #lockscreen #relatable #dailycharm",
+  "variant": {
+    "name": "215-group-project",
+    "head": [
+      "group project,",
+      "day one:"
+    ],
+    "one": "task",
+    "many": "tasks",
+    "tasks": [
+      "make group chat",
+      "pick a topic",
+      "split the work",
+      "find sources",
+      "outline",
+      "slide template",
+      "book a room",
+      "email prof",
+      "shared doc",
+      "deadline list",
+      "research part",
+      "draft intro",
+      "make charts",
+      "cite sources",
+      "practice talk",
+      "rubric check",
+      "who's presenting",
+      "proofread",
+      "export PDF",
+      "submit link",
+      "peer review",
+      "thank-you msg",
+      "pray"
+    ]
+  }
+}
