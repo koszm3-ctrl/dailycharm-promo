@@ -1,0 +1,38 @@
+{
+  "title": "wednesday at 3pm:",
+  "caption": "#todolist #productivity #lockscreen #relatable #dailycharm",
+  "variant": {
+    "name": "224-midweek-slump",
+    "head": [
+      "wednesday",
+      "at 3pm:"
+    ],
+    "one": "task",
+    "many": "tasks",
+    "tasks": [
+      "finish deck",
+      "reply to Sam",
+      "budget review",
+      "fix bug #17",
+      "book flights",
+      "order lunch",
+      "call vet",
+      "sign contract",
+      "team sync",
+      "pay invoice",
+      "laundry",
+      "groceries",
+      "renew license",
+      "clean desk",
+      "email boss",
+      "text Mia",
+      "water plants",
+      "read 10 pages",
+      "gym 6pm",
+      "meal prep",
+      "plan Friday",
+      "coffee #3",
+      "keep going"
+    ]
+  }
+}

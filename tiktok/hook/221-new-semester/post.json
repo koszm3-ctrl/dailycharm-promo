@@ -1,0 +1,38 @@
+{
+  "title": "new semester, week one:",
+  "caption": "#todolist #productivity #lockscreen #relatable #dailycharm",
+  "variant": {
+    "name": "221-new-semester",
+    "head": [
+      "new semester,",
+      "week one:"
+    ],
+    "one": "task",
+    "many": "tasks",
+    "tasks": [
+      "buy textbooks",
+      "print syllabus",
+      "pick seats",
+      "join group chat",
+      "set up planner",
+      "library card",
+      "email advisor",
+      "gym schedule",
+      "meal plan",
+      "bus pass",
+      "course portal",
+      "laptop update",
+      "find lockers",
+      "club fair",
+      "part-time shifts",
+      "pay fees",
+      "read ch. 1",
+      "lab safety quiz",
+      "office hours",
+      "budget sheet",
+      "laundry day",
+      "call home",
+      "sleep early"
+    ]
+  }
+}

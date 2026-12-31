@@ -1,0 +1,38 @@
+{
+  "title": "work from home day:",
+  "caption": "#todolist #productivity #lockscreen #relatable #dailycharm",
+  "variant": {
+    "name": "219-wfh-day",
+    "head": [
+      "work from home",
+      "day:"
+    ],
+    "one": "task",
+    "many": "tasks",
+    "tasks": [
+      "9am standup",
+      "answer Slack",
+      "fix the Wi-Fi",
+      "update tracker",
+      "client call",
+      "lunch (where?)",
+      "laundry break",
+      "review PR #91",
+      "write report",
+      "book dentist",
+      "pay rent",
+      "water plants",
+      "walk the dog",
+      "mute neighbors",
+      "inbox zero",
+      "team retro",
+      "refill coffee",
+      "sign the form",
+      "order lamp",
+      "stretch",
+      "log off at 6",
+      "dinner plan",
+      "close laptop"
+    ]
+  }
+}

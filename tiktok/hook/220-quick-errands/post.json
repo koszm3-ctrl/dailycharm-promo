@@ -1,0 +1,38 @@
+{
+  "title": "my 'quick' errands:",
+  "caption": "#todolist #productivity #lockscreen #relatable #dailycharm",
+  "variant": {
+    "name": "220-quick-errands",
+    "head": [
+      "my 'quick'",
+      "errands:"
+    ],
+    "one": "thing",
+    "many": "things",
+    "tasks": [
+      "post office",
+      "pharmacy",
+      "dry cleaning",
+      "bank deposit",
+      "return shoes",
+      "key copy",
+      "car wash",
+      "gas",
+      "groceries",
+      "pet food",
+      "pick up parcel",
+      "print photos",
+      "phone repair",
+      "library books",
+      "gift wrap",
+      "oil change",
+      "hardware store",
+      "recycle bins",
+      "coffee beans",
+      "birthday card",
+      "light bulbs",
+      "batteries",
+      "go home"
+    ]
+  }
+}
